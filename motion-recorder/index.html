@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politika zasebnosti — Motion recorder</title>
+<style>
+:root { color-scheme: light dark; }
+body { font: 17px/1.55 -apple-system, system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 28px; } h2 { font-size: 21px; margin-top: 32px; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { border: 1px solid #8884; padding: 8px; text-align: left; vertical-align: top; }
+</style>
+</head>
+<body>
+<h1>Politika zasebnosti — Motion recorder</h1>
+<p><em>Zadnja posodobitev: 16. oktober 2026</em></p>
+<p>Motion recorder je testna aplikacija za razvoj samodejnega štetja golf udarcev. Ta stran pojasni, katere podatke aplikacija zbira, zakaj, in kako jih lahko dobiš izbrisane.</p>
+<h2>Kdo je odgovoren za podatke</h2>
+<p>Nace Bertoncelj
+Kontakt: nace.bertoncelj@gmail.com</p>
+<h2>Katere podatke zbiramo</h2>
+<p>Podatke zbiramo samo med snemanjem, ki ga sam začneš z gumbom ZAČNI SNEMANJE in končaš z USTAVI SNEMANJE.</p>
+<table>
+<thead>
+<tr>
+<th>Podatek</th>
+<th>Kaj točno</th>
+<th>Zakaj</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Natančna lokacija</td>
+<td>GPS položaj, hitrost in smer med rundo</td>
+<td>Ugotoviti, kje na igrišču si bil, in iz tega razločiti udarce od hoje</td>
+</tr>
+<tr>
+<td>Zvok</td>
+<td>Zvok z mikrofona med rundo (tudi skozi žep ali torbo)</td>
+<td>Prepoznati zvok udarca žogice</td>
+</tr>
+<tr>
+<td>Gibanje</td>
+<td>Pospeškomer, žiroskop, kompas in usmerjenost telefona</td>
+<td>Prepoznati zamah in korake</td>
+</tr>
+<tr>
+<td>Igrišče</td>
+<td>Igrišče, ki ga izbereš pred snemanjem</td>
+<td>Povezati posnetek z igriščem</td>
+</tr>
+<tr>
+<td>Ime</td>
+<td>Ime, ki ga vpišeš ob prvem zagonu</td>
+<td>Da vemo, čigav je posnetek</td>
+</tr>
+<tr>
+<td>Anonimni ID</td>
+<td>Naključen ID, ki ga ustvari Firebase Authentication</td>
+<td>Da lahko telefon naloži posnetke v svojo mapo</td>
+</tr>
+<tr>
+<td>Podatki o napravi</td>
+<td>Model telefona, verzija iOS in verzija aplikacije</td>
+<td>Razumeti razlike med telefoni</td>
+</tr>
+</tbody>
+</table>
+<p>Ne zbiramo e-pošte, telefonske številke, stikov, fotografij ali drugih podatkov. Ne uporabljamo oglaševalskih ID-jev in te ne spremljamo med drugimi aplikacijami ali spletnimi stranmi.</p>
+<h2>Kako uporabljamo podatke</h2>
+<p>Podatke uporabljamo izključno za razvoj in testiranje algoritma, ki samodejno šteje golf udarce. Posnetkov ne prodajamo, ne delimo z oglaševalci in jih ne uporabljamo za trženje.</p>
+<h2>Kam se podatki shranijo</h2>
+<p>Po koncu snemanja se posnetek samodejno naloži v shrambo Google Firebase (Cloud Storage in Firestore), ki jo upravljamo mi. Do posnetkov imamo dostop samo mi. Drugi uporabniki aplikacije do njih ne morejo. Google deluje kot naš obdelovalec podatkov.</p>
+<p>Posnetki ostanejo tudi na tvojem telefonu, dokler ne odstraniš aplikacije.</p>
+<h2>Kako dolgo hranimo podatke</h2>
+<p>Posnetke hranimo, dokler traja razvoj in testiranje aplikacije, najdlje 24 mesecev po zadnjem posnetku. Nato jih izbrišemo ali nepovratno anonimiziramo.</p>
+<h2>Tvoje pravice</h2>
+<p>Kadar koli lahko zahtevaš vpogled, popravek ali izbris svojih podatkov, ali umik soglasja. Piši na nace.bertoncelj@gmail.com in navedi ime, ki si ga vpisal v aplikacijo, in datum posnetkov. Izbris opravimo v 30 dneh. Pravico do pritožbe imaš tudi pri Informacijskem pooblaščencu Republike Slovenije (www.ip-rs.si).</p>
+<p>Soglasje za lokacijo, mikrofon in gibanje lahko kadar koli umakneš v Nastavitve → Motion recorder. Aplikacija brez njih ne more snemati.</p>
+<h2>Otroci</h2>
+<p>Aplikacija ni namenjena otrokom, mlajšim od 16 let.</p>
+<h2>Spremembe</h2>
+<p>Če politiko spremenimo, to objavimo na tej strani z novim datumom.</p>
+</body>
+</html>
