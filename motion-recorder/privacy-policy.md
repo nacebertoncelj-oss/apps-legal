@@ -6,7 +6,7 @@ Motion recorder je testna aplikacija za razvoj samodejnega štetja golf udarcev.
 
 ## Kdo je odgovoren za podatke
 
-Nace Bertoncelj
+Nace Bertoncelj  
 Kontakt: nace.bertoncelj@gmail.com
 
 ## Katere podatke zbiramo
