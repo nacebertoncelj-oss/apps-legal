@@ -1,6 +1,6 @@
 # Politika zasebnosti — Motion recorder
 
-*Zadnja posodobitev: 16. oktober 2026*
+*Zadnja posodobitev: 11. december 2026*
 
 Motion recorder je testna aplikacija za razvoj samodejnega štetja golf udarcev. Ta stran pojasni, katere podatke aplikacija zbira, zakaj, in kako jih lahko dobiš izbrisane.
 
@@ -19,6 +19,8 @@ Podatke zbiramo samo med snemanjem, ki ga sam začneš z gumbom ZAČNI SNEMANJE 
 | Zvok | Zvok z mikrofona med rundo (tudi skozi žep ali torbo) | Prepoznati zvok udarca žogice |
 | Gibanje | Pospeškomer, žiroskop, kompas in usmerjenost telefona | Prepoznati zamah in korake |
 | Igrišče | Igrišče, ki ga izbereš pred snemanjem | Povezati posnetek z igriščem |
+| Roka | Ali igraš kot levičar ali desničar | Pravilno razložiti gibanje med udarcem |
+| Mesto telefona | Kje je bil telefon med snemanjem (žep, torba ...), kot odgovoriš pred snemanjem in po njem | Razumeti, kako mesto telefona vpliva na posnetek |
 | Ime | Ime, ki ga vpišeš ob prvem zagonu | Da vemo, čigav je posnetek |
 | Anonimni ID | Naključen ID, ki ga ustvari Firebase Authentication | Da lahko telefon naloži posnetke v svojo mapo |
 | Podatki o napravi | Model telefona, verzija iOS in verzija aplikacije | Razumeti razlike med telefoni |
